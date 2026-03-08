@@ -1,0 +1,166 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.body {
+  font-family: sans-serif;
+  width: 100%;
+  height: 100vh;
+  position: relative;
+}
+
+.container {
+  width: 100%;
+  height: 100%;
+}
+
+.main {
+  width: 80%;
+  height: 70%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border: 2px solid black;
+  background-color: lightgray !important;
+}
+
+.title {
+  text-align: center;
+  font-size: 28px;
+  font-family: sans-serif;
+  font-weight: 400;
+  margin: 35px 0px;
+}
+
+.card {
+  display: inline-block;
+  width: 25%;
+  height: 50vh;
+  position: relative;
+  text-align: center;
+  background-color: white;
+}
+
+.left-button {
+  display: inline-block;
+  position: absolute;
+  top: 50%;
+  left: 10%;
+  transform: translate(-10%, -50%);
+  background-image: url(./left-arrow.png);
+  width: 50px;
+  height: 50px;
+  z-index: 3;
+  background-size: contain;
+  background-position: center;
+  border-radius: 150px;
+}
+
+.card-1 {
+  position: absolute;
+  top: 50%;
+  left: 25%;
+  transform: translate(-50%, -50%);
+  background-color: lightgray;
+  width: 20%;
+  height: 40vh;
+}
+
+.card-2 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: lightgray;
+}
+
+.card-3 {
+  position: absolute;
+  top: 50%;
+  left: 75%;
+  transform: translate(-50%, -50%);
+  background-color: lightgray;
+  width: 20%;
+  height: 40vh;
+}
+
+.card-fieldset {
+  height: 100%;
+  background-color: white;
+}
+
+.fieldset-main {
+  box-shadow: 5px 5px 10px 2px rgba(0, 0, 0, 0.5);
+}
+
+.img {
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  width: 120px;
+  height: 120px;
+  border-radius: 250px;
+  background-color: beige;
+}
+
+.img-1 {
+  background-image: url(./istockphoto-1399565382-612x612.jpg);
+}
+
+.img-2 {
+  background-image: url(./istockphoto-1587604256-612x612.jpg);
+}
+
+.img-3 {
+  background-image: url(./smiling-young-male-professional-standing-with-arms-crossed-while-making-eye-contact-against-isolated-background_662251-838.jpg);
+}
+
+.text-class {
+  padding: 35px 0px;
+  font-family: sans-serif;
+}
+
+.left-parenthesis {
+  position: absolute;
+  top: 35%;
+  left: 10%;
+  transform: scale(4);
+  color: rgb(96, 186, 216);
+}
+
+.card-name {
+  font-size: 19px;
+  font-weight: 100;
+  margin-bottom: 15px;
+}
+
+.card-paragraph {
+  padding: 0px 35px;
+  color: rgb(158, 156, 156);
+}
+
+.right-parenthesis {
+  position: absolute;
+  top: 75%;
+  left: 90%;
+  transform: scale(4);
+  color: rgb(96, 186, 216);
+}
+
+.right-button {
+  display: inline-block;
+  position: absolute;
+  top: 50%;
+  left: 90%;
+  transform: translate(-100%, -50%);
+  background-image: url(./right-arrow.png);
+  width: 50px;
+  height: 50px;
+  z-index: 3;
+  background-size: contain;
+  background-position: center;
+  border-radius: 150px;
+}
